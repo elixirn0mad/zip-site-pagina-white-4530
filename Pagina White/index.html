@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portal informativo sobre as novidades, história e tendências dos chocolates e ovos de Páscoa Kopenhagen.">
+    <title>Pascoa 2026 | Portal de Informação e Tendências</title>
+    <style>
+        /* Reset e Fontes */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: #f8f8f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho estilo Portal de Notícias */
+        header {
+            background-color: #A30000;
+            color: white;
+            padding: 15px 0;
+            border-bottom: 4px solid #7a0000;
+        }
+        .header-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: -1px;
+            text-decoration: none;
+            color: white;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        nav ul li a:hover {
+            color: #ffcccc;
+        }
+
+        /* Container Principal */
+        main {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Estilo das Tags de Editoria e Autoria */
+        .tag {
+            color: #A30000;
+            font-size: 13px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            display: inline-block;
+            margin-right: 10px;
+        }
+        .author-index {
+            font-size: 12px;
+            color: #666;
+            font-style: italic;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* Destaque Principal (Post 1) */
+        .featured-post {
+            display: flex;
+            gap: 30px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 4px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+        .featured-image {
+            flex: 1.5;
+        }
+        .featured-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 4px;
+            display: block;
+        }
+        .featured-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .featured-content h1 {
+            font-size: 32px;
+            line-height: 1.2;
+            margin-bottom: 10px;
+            color: #222;
+        }
+        .featured-content h1 a {
+            text-decoration: none;
+            color: #222;
+        }
+        .featured-content h1 a:hover {
+            color: #A30000;
+        }
+        .featured-content p {
+            font-size: 16px;
+            color: #555;
+        }
+
+        /* Título de Seção (Mais Lidas) */
+        .section-title {
+            font-size: 22px;
+            color: #A30000;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+            font-weight: bold;
+        }
+
+        /* Grid de Notícias Secundárias (Posts 2 e 3) */
+        .secondary-posts {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        .post-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 4px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+        }
+        .post-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+        .post-card h2 {
+            font-size: 22px;
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+        .post-card h2 a {
+            text-decoration: none;
+            color: #222;
+        }
+        .post-card h2 a:hover {
+            color: #A30000;
+        }
+        .post-card p {
+            font-size: 15px;
+            color: #555;
+            flex-grow: 1; /* Faz o texto preencher o espaço e alinhar os cards */
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #222;
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            font-size: 13px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 800px) {
+            .featured-post { flex-direction: column; }
+            .secondary-posts { grid-template-columns: 1fr; } /* Empilha no celular */
+            .header-container { flex-direction: column; gap: 15px; text-align: center; }
+            nav ul { flex-wrap: wrap; justify-content: center; }
+            .featured-image img { height: auto; max-height: 300px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Pascoa 2026</a>
+            <nav>
+                <ul>
+                    <li><a href="#">Lançamentos</a></li>
+                    <li><a href="#">Clássicos</a></li>
+                    <li><a href="#">Linha Premium</a></li>
+                    <li><a href="#">História</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <article class="featured-post">
+            <div class="featured-image">
+                <a href="post1.html">
+                    <img src="https://hojepr.com/wp-content/uploads/2026/03/TODOS_LOJA_KOPENHAGEN_46-2-1536x1364-1.jpg" alt="Ovos de Páscoa focados em tendências e texturas">
+                </a>
+            </div>
+            <div class="featured-content">
+                <div>
+                    <span class="tag">Tendências 2026</span>
+                </div>
+                <h1><a href="post1.html">Os 5 Ovos de Páscoa Kopenhagen Mais Comentados de 2026: Conheça os Detalhes</a></h1>
+                <span class="author-index">Por Carlos Almeida</span>
+                <p>Descubra quais são as apostas da chocolataria que estão gerando mais curiosidade. Uma análise profunda sobre os ingredientes, texturas e diferenciais de cada lançamento para este ano.</p>
+            </div>
+        </article>
+
+        <h2 class="section-title">Mais Lidas</h2>
+
+        <section class="secondary-posts">
+            
+            <article class="post-card">
+                <a href="post2.html">
+                    <img src="https://mondomoda.com.br/wp-content/uploads/2022/03/kopenhagen-pascoa-2022.jpg" alt="Pedaços de chocolate clássico ao leite">
+                </a>
+                <div>
+                    <span class="tag">Tradição</span>
+                </div>
+                <h2><a href="post2.html">A Tradição do Ovo Língua de Gato: O Que Faz Dele um Clássico?</a></h2>
+                <span class="author-index">Por Carlos Almeida</span>
+                <p>Entenda a história e a composição do chocolate mais icônico da marca. Uma viagem investigativa pela origem do formato e seu perfil sensorial inconfundível.</p>
+            </article>
+
+            <article class="post-card">
+                <a href="post3.html">
+                    <img src="https://www.rbsdirect.com.br/filestore/6/6/2/9/6/5/5_6ee035d239e727a/5569266_b018243b2d8ba19.png?format=webp&w=640" alt="Caixa de bombons e trufas sofisticadas">
+                </a>
+                <div>
+                    <span class="tag">Gastronomia</span>
+                </div>
+                <h2><a href="post3.html">Explorando a Linha Premium: Ingredientes, Design e Experiência</a></h2>
+                <span class="author-index">Por Carlos Almeida</span>
+                <p>Uma imersão técnica e detalhada nos ovos de Páscoa mais sofisticados da temporada. Descubra como a seleção da origem do cacau e a arquitetura das embalagens redefinem o mercado de luxo.</p>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Pascoa 2026 ©. Portal de conteúdo informativo e jornalístico independente. Não realizamos vendas.</p>
+    </footer>
+
+</body>
+</html>
